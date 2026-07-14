@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campaign Activation BTM — Agustus–Desember 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14171C;
+  --ink-soft:#5B6169;
+  --paper:#FAF7F1;
+  --panel:#FFFFFF;
+  --line:#E4DFD2;
+  --line-soft:#EEEAE0;
+  --navy:#1B3A4B;
+  --navy-deep:#0F252F;
+  --navy-soft:#DCE6E9;
+  --amber:#DE9530;
+  --amber-deep:#B7752080;
+  --amber-soft:#FBEDD8;
+  --surplus:#2F7D5D;
+  --surplus-soft:#E4F1EA;
+  --deficit:#BC4A3C;
+  --deficit-soft:#FBE8E4;
+  --radius:14px;
+  --radius-sm:9px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Plus Jakarta Sans',system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:60px;
+}
+.mono{font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums;}
+.display{font-family:'Fraunces',serif;}
+h1,h2,h3{font-family:'Fraunces',serif;margin:0;}
+p{margin:0;}
+
+/* ============ HERO ============ */
+.hero{
+  background:radial-gradient(ellipse 120% 100% at 50% -10%, #26495C 0%, var(--navy-deep) 55%, #081419 100%);
+  color:#fff;
+  padding:64px 24px 72px;
+  position:relative;
+  overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;opacity:.35;
+  background-image:
+    repeating-linear-gradient(90deg, transparent, transparent 62px, rgba(255,255,255,.05) 62px, rgba(255,255,255,.05) 64px);
+  pointer-events:none;
+}
+.hero-inner{max-width:1180px;margin:0 auto;position:relative;}
+.hero-eyebrow{
+  font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--amber);margin-bottom:18px;display:flex;align-items:center;gap:10px;
+}
+.hero-eyebrow .dash{width:28px;height:1px;background:var(--amber);display:inline-block;}
+.hero h1{
+  font-size:clamp(32px,4.8vw,54px);font-weight:700;line-height:1.08;letter-spacing:-0.01em;
+  max-width:920px;margin-bottom:20px;
+}
+.hero h1 em{font-style:italic;color:var(--amber);font-weight:600;}
+.hero-sub{
+  font-size:16.5px;line-height:1.7;color:#C9D6DA;max-width:640px;margin-bottom:36px;
+}
+.hero-stats{display:flex;gap:0;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14);padding-top:26px;}
+.hero-stat{padding:0 28px 0 0;margin-right:28px;border-right:1px solid rgba(255,255,255,.14);}
+.hero-stat:last-child{border-right:none;}
+.hero-stat .val{font-family:'IBM Plex Mono',monospace;font-size:23px;font-weight:700;color:#fff;}
+.hero-stat .lbl{font-size:11.5px;color:#9BB0B6;margin-top:4px;text-transform:uppercase;letter-spacing:.05em;}
+
+/* ============ PAGE NAV ============ */
+.pagenav-wrap{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1px solid var(--line);}
+.pagenav{max-width:1180px;margin:0 auto;display:flex;gap:2px;padding:0 24px;overflow-x:auto;}
+.pagenav button{
+  border:none;background:transparent;padding:16px 20px 14px;font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:13.5px;font-weight:700;color:var(--ink-soft);cursor:pointer;white-space:nowrap;
+  border-bottom:3px solid transparent;display:flex;align-items:center;gap:8px;transition:.15s;
+}
+.pagenav button .num{
+  font-family:'IBM Plex Mono',monospace;font-size:11px;width:20px;height:20px;border-radius:5px;
+  background:var(--line-soft);color:var(--ink-soft);display:inline-flex;align-items:center;justify-content:center;
+}
+.pagenav button:hover{color:var(--ink);}
+.pagenav button.active{color:var(--navy);border-bottom-color:var(--amber);}
+.pagenav button.active .num{background:var(--navy);color:#fff;}
+
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px;}
+
+/* ============ PAGE / SECTION ============ */
+.page{padding:48px 0 24px;}
+.page-head{margin-bottom:36px;max-width:760px;}
+.page-eyebrow{
+  font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--navy);margin-bottom:10px;
+}
+.page-head h2{font-size:clamp(24px,3vw,34px);font-weight:700;line-height:1.15;margin-bottom:12px;}
+.page-head .desc{font-size:14.5px;line-height:1.7;color:var(--ink-soft);}
+
+.section{margin-bottom:44px;}
+.section-title{
+  font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft);
+  margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--line);
+}
+
+/* ============ CARD / PANEL ============ */
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;margin-bottom:22px;}
+.panel-tight{padding:20px 22px;}
+
+/* insight callout */
+.insight{
+  background:var(--navy);color:#fff;border-radius:var(--radius);padding:26px 30px;margin-bottom:22px;
+  position:relative;overflow:hidden;
+}
+.insight::before{content:"";position:absolute;top:0;left:0;width:4px;height:100%;background:var(--amber);}
+.insight .tag{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:10px;}
+.insight h3{color:#fff;font-size:19px;margin-bottom:10px;font-weight:600;}
+.insight p{color:#C9D6DA;font-size:14px;line-height:1.75;}
+.insight p+p{margin-top:10px;}
+.insight b{color:#fff;}
+
+/* narrative / story block */
+.story{padding:8px 0 20px;}
+.story p{font-size:15.5px;line-height:1.85;color:var(--ink);max-width:760px;}
+.story p+p{margin-top:14px;}
+.story .lede{font-family:'Fraunces',serif;font-size:22px;font-weight:500;line-height:1.5;color:var(--navy);font-style:italic;max-width:760px;}
+
+/* ============ CONTROL / EDITABLE FIELDS ============ */
+.field-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;}
+.field{display:flex;flex-direction:column;gap:6px;}
+.field label{font-size:11.5px;font-weight:700;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.03em;}
+.field input,.field select{
+  font-family:'IBM Plex Mono',monospace;font-size:14px;border:1px solid var(--line);border-radius:8px;
+  padding:9px 11px;background:#fff;color:var(--ink);width:100%;
+}
+.field select{font-family:'Plus Jakarta Sans',sans-serif;font-size:13.5px;}
+.field input:focus,.field select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px var(--navy-soft);}
+.field .hint{font-size:11px;color:var(--ink-soft);}
+
+/* ============ TABLE ============ */
+.table-scroll{overflow-x:auto;border:1px solid var(--line-soft);border-radius:var(--radius-sm);}
+table{width:100%;border-collapse:collapse;min-width:620px;}
+th{
+  text-align:left;font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-soft);
+  font-weight:700;padding:10px 12px;background:#F5F2EA;border-bottom:1px solid var(--line);white-space:nowrap;
+}
+td{padding:10px 12px;border-bottom:1px solid var(--line-soft);font-size:13px;white-space:nowrap;}
+tr:last-child td{border-bottom:none;}
+tr.total-row td{font-weight:700;background:#F5F2EA;}
+tr.highlight-row td{background:var(--amber-soft);}
+td.num,th.num{text-align:right;}
+.pos{color:var(--surplus);font-weight:700;}
+.neg{color:var(--deficit);font-weight:700;}
+
+.badge{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:700;}
+.badge.ok{background:var(--surplus-soft);color:var(--surplus);}
+.badge.warn{background:var(--deficit-soft);color:var(--deficit);}
+.badge .dot{width:5px;height:5px;border-radius:50%;background:currentColor;}
+
+/* ============ TIER CARDS (3 kelompok harga) ============ */
+.tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+@media (max-width:760px){.tier-grid{grid-template-columns:1fr;}}
+.tier-card{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:#fff;position:relative;}
+.tier-card.active-forecast{border-color:var(--amber);box-shadow:0 0 0 3px var(--amber-soft);}
+.tier-card .tier-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-soft);}
+.tier-card .tier-price{font-family:'IBM Plex Mono',monospace;font-size:26px;font-weight:700;color:var(--navy);margin:8px 0 4px;}
+.tier-card .tier-range{font-size:12px;color:var(--ink-soft);}
+.tier-card .tier-share{margin-top:14px;padding-top:14px;border-top:1px solid var(--line-soft);font-size:12.5px;color:var(--ink-soft);}
+.tier-card .tier-share b{color:var(--ink);}
+.tier-pin{
+  position:absolute;top:-9px;right:16px;background:var(--amber);color:#fff;font-size:10px;font-weight:700;
+  padding:3px 10px;border-radius:999px;letter-spacing:.03em;
+}
+
+/* ============ JOURNEY / ROUTE FUNNEL (signature element) ============ */
+.route-funnel{padding:34px 20px 10px;position:relative;}
+.route-line{position:relative;height:3px;background:var(--line);margin:0 40px;border-radius:2px;}
+.route-line-fill{position:absolute;top:0;left:0;height:100%;background:linear-gradient(90deg,var(--navy),var(--amber));border-radius:2px;}
+.route-stops{display:flex;justify-content:space-between;margin:0 20px;position:relative;top:-3px;}
+.route-stop{flex:1;text-align:center;position:relative;padding:0 4px;}
+.route-stop-dot{
+  width:20px;height:20px;border-radius:50%;background:var(--navy);border:4px solid var(--paper);
+  margin:0 auto 14px;position:relative;z-index:2;
+}
+.route-stop-dot.dim{background:var(--line);}
+.route-stop-label{font-family:'IBM Plex Mono',monospace;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);margin-bottom:6px;}
+.route-stop-name{font-weight:700;font-size:14.5px;color:var(--ink);margin-bottom:6px;}
+.route-stop-n{font-family:'IBM Plex Mono',monospace;font-size:24px;font-weight:700;color:var(--navy);}
+.route-stop-pct{font-size:11.5px;color:var(--ink-soft);margin-top:2px;}
+.route-stop-desc{font-size:12px;color:var(--ink-soft);margin-top:8px;line-height:1.6;max-width:200px;margin-left:auto;margin-right:auto;}
+.route-dropoff{
+  position:absolute;top:-26px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--deficit);
+  background:var(--deficit-soft);padding:2px 8px;border-radius:6px;font-weight:700;white-space:nowrap;
+}
+
+/* ============ CASE CARDS ============ */
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px;}
+@media (max-width:760px){.case-grid{grid-template-columns:1fr;}}
+.case-card{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:#fff;}
+.case-card .case-tag{
+  display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:700;padding:3px 9px;
+  border-radius:6px;background:var(--navy);color:#fff;margin-bottom:12px;letter-spacing:.04em;
+}
+.case-card h4{font-size:15.5px;font-weight:700;margin-bottom:8px;color:var(--ink);font-family:'Plus Jakarta Sans',sans-serif;}
+.case-card p{font-size:12.5px;line-height:1.65;color:var(--ink-soft);}
+.case-card .case-n{font-family:'IBM Plex Mono',monospace;font-size:28px;font-weight:700;color:var(--navy);margin:10px 0 2px;}
+.case-card .case-pct{font-size:12px;color:var(--ink-soft);}
+
+/* ============ TABS (mekanisme/Harga Coret vs Cashback) ============ */
+.subtabbar{display:flex;gap:6px;background:#EFEAE0;padding:4px;border-radius:10px;width:fit-content;margin-bottom:18px;}
+.subtabbtn{border:none;background:transparent;padding:9px 18px;border-radius:8px;font-size:13px;font-weight:700;color:var(--ink-soft);cursor:pointer;font-family:'Plus Jakarta Sans',sans-serif;}
+.subtabbtn.active{background:#fff;color:var(--navy);box-shadow:0 1px 2px rgba(0,0,0,.08);}
+
+/* ============ STAT STRIP ============ */
+.stat-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px;}
+.stat-box{background:#F5F2EA;border-radius:var(--radius-sm);padding:14px 16px;}
+.stat-box .lbl{font-size:10.5px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.04em;font-weight:700;}
+.stat-box .val{font-family:'IBM Plex Mono',monospace;font-size:17px;font-weight:700;margin-top:5px;color:var(--ink);}
+
+.foot-note{font-size:12px;color:var(--ink-soft);line-height:1.7;margin-top:14px;}
+.foot-note b{color:var(--ink);}
+
+@media (max-width:640px){
+  .hero{padding:44px 18px 52px;}
+  .hero-stat{margin-right:18px;padding-right:18px;}
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow"><span class="dash"></span>FDL × TBK &nbsp;·&nbsp; Campaign Activation Proposal &nbsp;·&nbsp; BTM Travel</div>
+    <h1>Satu penumpang offline yang naik <em>tiga kali</em> lewat platform kita — bukan cuma satu kali migrasi.</h1>
+    <p class="hero-sub">Skema aktivasi AOC (akuisisi) dan program retensi Repeat User untuk BTM Travel, dirancang self-funding dari komisi negosiasi 4% — dengan buffer Rp10 juta hanya sebagai jaring pengaman, bukan sumber dana utama. Periode: 1 Agustus – 31 Desember 2026.</p>
+    <div class="hero-stats" id="hero-stats"></div>
+  </div>
+</div>
+
+<div class="pagenav-wrap">
+  <div class="pagenav" id="pagenav"></div>
+</div>
+
+<div class="wrap" id="app"></div>
+
+<script>
+// ===================== STATE =====================
+const state = {
+  activePage: 1,
+  // Harga & tier (dari analisis 122 rute granular Apr-Jun 2026, pax-weighted) — PENGELOMPOKKAN TETAP
+  hargaBawah: 70228,
+  hargaMedian: 109879,
+  hargaAtas: 167251,
+  shareBawah: 39.9,
+  shareMedian: 20.2,
+  shareAtas: 39.9,
+  forecastHarga: 120422, // rekalibrasi: rata-rata tertimbang Total_Bayar/Pax riil (dok. Rute-BTM-Okupansi), bukan median
+
+  komisiSaatIni: 6,
+  komisiCampaign: 4,
+  komisiReserve: 2,
+  budgetPromo: 10000000,
+
+  targetAOC: 13221,     // rata-rata pool offline Apr-Jun 2026
+  targetRepeat: 6103,   // rata-rata unique user WL Apr-Jun 2026
+  retensiOrganik: 37,   // % baseline retensi bulanan BTM (data Apr-Mei 2026)
+
+  hargaCoretPct: 4,     // % harga coret trip 1 (no cap) — berlaku di semua skema AOC
+  cashbackAOC: 3000,    // Rp cashback trip 2 (AOC Skema 01)
+  cashbackRepeat: 5000, // Rp cashback repeat program (Repeat Skema 01)
+
+  // Skema 02 AOC — Chained Promo 3 Voucher (total Rp15.000, 4 trip)
+  aoc2Vouchers: [2500, 5000, 7500],
+  // Skema 03 AOC — Chained Promo 5 Voucher (total Rp20.000, 6 trip)
+  aoc3Vouchers: [5000, 2500, 2500, 5000, 5000],
+  // Repeat Skema 02 — 3 Voucher @Rp5.000 (total Rp15.000, 4 trip)
+  repeat2Vouchers: [5000, 5000, 5000],
+
+  aocScenarios: [10,15,25,50,75,100],
+  repeatScenarios: [10,15,25,50,75,100],
+  aocSubTab: 'coret', // 'coret' | 'cashback' | 'funnel'
+  funnelPct: 25, // migrasi % dipakai utk ilustrasi funnel case A/B/C
+  aoc2Pct: 25, // ilustrasi funnel Skema 02
+  aoc3Pct: 25, // ilustrasi funnel Skema 03
+  repeat2Pct: 25, // ilustrasi funnel Repeat Skema 02
+  summaryPct: 50, // skenario representatif utk halaman Summary
+
+  periodMonths: 5, // Agustus - Desember 2026
+};
+
+function fmtRp(n){
+  const sign = n<0 ? '-' : '';
+  n = Math.abs(Math.round(n));
+  return sign + 'Rp' + n.toLocaleString('id-ID');
+}
+function fmtNum(n, d=0){
+  return Number(n).toLocaleString('id-ID', {maximumFractionDigits:d, minimumFractionDigits:d});
+}
+function fmtPct(n, d=1){
+  return Number(n).toLocaleString('id-ID', {maximumFractionDigits:d, minimumFractionDigits:d}) + '%';
+}
+
+// ===================== COMPUTE ENGINE =====================
+// Harga Coret Trip 1: % dari harga tiket, no cap -> self-funding by construction
+// (Budget = Komisi selalu, karena % coret = % komisi campaign)
+function computeHargaCoret(pct, harga){
+  const n1 = Math.round(state.targetAOC * pct/100);
+  const budget = n1 * harga * (state.hargaCoretPct/100);
+  const komisi = budget;
+  return {n1, budget, komisi, selisih: komisi-budget};
+}
+
+// Cashback AOC Trip 2: funded 1x dari komisi trip2 SAJA (trip1 sudah dipakai buat Harga Coret)
+function computeCashbackAOC(pct, harga){
+  const n1 = Math.round(state.targetAOC * pct/100);
+  const n2 = Math.round(n1 * (state.retensiOrganik/100));
+  const budget = n2 * state.cashbackAOC;
+  const komisi = n2 * harga * (state.komisiCampaign/100);
+  const totalDana = state.budgetPromo + komisi;
+  const selisih = totalDana - budget;
+  return {n1, n2, budget, komisi, totalDana, selisih, marginPerUser: harga*(state.komisiCampaign/100)-state.cashbackAOC};
+}
+
+// Funnel Case A/B/C (pakai retensi organik utk drop-off antar trip)
+function computeFunnel(pct){
+  const n1 = Math.round(state.targetAOC * pct/100);
+  const n2 = Math.round(n1 * (state.retensiOrganik/100));
+  const n3 = Math.round(n2 * (state.retensiOrganik/100));
+  return {n1, n2, n3, caseA:n1-n2, caseB:n2-n3, caseC:n3};
+}
+
+// Repeat Program: standalone, 2x trip (trip1 earn + trip2 redeem, tidak ada klaim lain di trip1)
+// Budget HANYA dari komisi 4%, tidak pakai Budget Promo 10jt (itu dedicated utk AOC)
+function computeRepeat(pct, harga){
+  const n = Math.round(state.targetRepeat * pct/100);
+  const budget = n * state.cashbackRepeat;
+  const komisi = n * harga * (state.komisiCampaign/100) * 2;
+  const profit = komisi - budget;
+  return {n, budget, komisi, profit, marginPerUser: harga*(state.komisiCampaign/100)*2-state.cashbackRepeat};
+}
+
+function komisiReserveVal(){ return Math.max(0, state.komisiSaatIni - state.komisiCampaign); }
+
+// ===================== GENERIC CHAINED-PROMO ENGINE (Skema 02/03 AOC, Skema 02 Repeat) =====================
+// Prinsip funding SAMA PERSIS dengan Skema 01 (tidak diubah), cuma digeneralisasi untuk N voucher berantai:
+// - AOC: Trip 1 (Harga Coret) selalu self-funding sendiri (budget=komisi). Tiap trip berikutnya (redeem
+//   voucher ke-i) didanai HANYA dari komisi trip itu sendiri — 1x, bukan akumulasi, karena komisi trip
+//   sebelumnya sudah "abis" dipakai buat voucher sebelumnya.
+// - Repeat: Trip 1 (earn, tanpa biaya) TIDAK punya klaim lain, jadi komisinya "nganggur" dan boleh dipakai
+//   bantu danai voucher berikutnya. Makanya Total Komisi Repeat = semua trip (termasuk trip 1), sementara
+//   Total Budget cuma dari trip-trip yang redeem voucher.
+function funnelPops(n1, extraStages){
+  const pops = [n1];
+  for(let i=0;i<extraStages;i++){
+    pops.push(Math.round(pops[pops.length-1] * (state.retensiOrganik/100)));
+  }
+  return pops;
+}
+function computeChainedAOC(pct, harga, vouchers){
+  const n1 = Math.round(state.targetAOC * pct/100);
+  const pops = funnelPops(n1, vouchers.length); // [N1, N2, ..., N(k+1)]
+  const budgetCoret = n1 * harga * (state.hargaCoretPct/100);
+  const komisiCoret = budgetCoret; // self-funding
+  let budgetCB = 0, komisiCB = 0;
+  vouchers.forEach((v,i)=>{
+    const n = pops[i+1];
+    budgetCB += n * v;
+    komisiCB += n * harga * (state.komisiCampaign/100);
+  });
+  const totalBudget = budgetCoret + budgetCB;
+  const totalKomisi = komisiCoret + komisiCB;
+  const totalDana = state.budgetPromo + totalKomisi;
+  const selisih = totalDana - totalBudget;
+  return {pops, n1, budgetCoret, komisiCoret, budgetCB, komisiCB, totalBudget, totalKomisi, totalDana, selisih, surplus: selisih>=0};
+}
+function computeChainedRepeat(pct, harga, vouchers){
+  const n1 = Math.round(state.targetRepeat * pct/100);
+  const pops = funnelPops(n1, vouchers.length);
+  let budget = 0;
+  vouchers.forEach((v,i)=>{ budget += pops[i+1] * v; });
+  const komisi = pops.reduce((s,p)=>s+p,0) * harga * (state.komisiCampaign/100); // semua trip, termasuk trip1 (free)
+  const profit = komisi - budget;
+  return {pops, n1, budget, komisi, profit, surplus: profit>=0};
+}
+// Profit dari sisa Komisi 2% (di luar 4% campaign) — ceiling (asumsi full journey) & funnel-adjusted (realistis)
+function computeProfit2(n1, totalTrips, harga, pops){
+  const ceiling = n1 * totalTrips * (state.komisiReserve/100) * harga;
+  const funnelAdjusted = pops.reduce((s,p)=>s+p,0) * (state.komisiReserve/100) * harga;
+  return {ceiling, funnelAdjusted};
+}
+
+// ===================== EVENT HANDLERS =====================
+function setPage(p){ state.activePage = p; renderApp(); window.scrollTo({top:0, behavior:'instant'}); }
+function onNum(key, val){ state[key] = parseFloat(val) || 0; renderApp(); }
+function setAocSubTab(t){ state.aocSubTab = t; renderApp(); }
+function setForecastHarga(val){ state.forecastHarga = parseFloat(val); renderApp(); }
+function setFunnelPct(val){ state.funnelPct = parseFloat(val); renderApp(); }
+function setVoucher(arrName, idx, val){ state[arrName][idx] = parseFloat(val) || 0; renderApp(); }
+function setSchemePct(key, val){ state[key] = parseFloat(val); renderApp(); }
+
+
+// ===================== RENDER: HERO + NAV =====================
+function renderHeroStats(){
+  const el = document.getElementById('hero-stats');
+  const items = [
+    ['Periode Aktivasi', '5 Bulan'],
+    ['Komisi Campaign', fmtPct(state.komisiCampaign,0)],
+    ['Budget Promo Tetap', fmtRp(state.budgetPromo)],
+    ['Target AOC', fmtNum(state.targetAOC)+' pax'],
+  ];
+  el.innerHTML = items.map(([lbl,val])=>`<div class="hero-stat"><div class="val">${val}</div><div class="lbl">${lbl}</div></div>`).join('');
+}
+
+const PAGES = [
+  {id:1, label:'Gambaran Awal'},
+  {id:2, label:'AOC · Skema 01'},
+  {id:3, label:'AOC · Skema 02'},
+  {id:4, label:'AOC · Skema 03'},
+  {id:5, label:'Repeat · Skema 01'},
+  {id:6, label:'Repeat · Skema 02'},
+  {id:7, label:'Summary'},
+];
+function renderNav(){
+  const el = document.getElementById('pagenav');
+  el.innerHTML = PAGES.map(p=>`
+    <button class="${state.activePage===p.id?'active':''}" onclick="setPage(${p.id})">
+      <span class="num">${p.id}</span>${p.label}
+    </button>
+  `).join('');
+}
+
+// ===================== PAGE 1: GAMBARAN AWAL =====================
+function renderPage1(){
+  return `
+  <div class="page">
+    <div class="page-head">
+      <div class="page-eyebrow">01 &middot; Konteks &amp; Asumsi Dasar</div>
+      <h2>Sebelum bicara skema, ini medan yang sebenarnya</h2>
+      <p class="desc">Setiap keputusan budget di halaman berikutnya bertumpu pada tiga angka di sini: variasi harga tiket riil, struktur komisi hasil negosiasi, dan siapa yang ditarget. Bukan asumsi bulat — semua angka ditarik dari data transaksi Apr&ndash;Jun 2026.</p>
+    </div>
+
+    <div class="section">
+      <div class="story">
+        <p class="lede">BTM bukan satu harga tiket — BTM adalah ratusan rute dengan lebih dari seratus titik harga berbeda, dari Rp20.000 untuk rute lokal Pandeglang, sampai Rp175.000 untuk rute lintas kota ke Bandung.</p>
+        <p>Rata-rata sederhana akan menyesatkan keputusan budget, karena satu rute ramai berharga rendah bisa mendominasi volume tanpa terlihat di angka rata-rata biasa. Karena itu kami pakai <b>rata-rata tertimbang volume (pax-weighted)</b> dari 122 rute granular, bukan rata-rata harga per rute begitu saja.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Variasi Harga Tiket — 3 Kelompok</div>
+      ${(() => {
+        const tierBandOf = (h) => h < 94000 ? 'bawah' : (h <= 160000 ? 'median' : 'atas');
+        const activeBand = tierBandOf(state.forecastHarga);
+        return `
+      <div class="tier-grid">
+        <div class="tier-card ${activeBand==='bawah'?'active-forecast':''}">
+          ${activeBand==='bawah'?'<div class="tier-pin">Basis Forecasting</div>':''}
+          <div class="tier-label">Kelompok 1 &middot; Lowest &ndash; Median Bawah</div>
+          <div class="tier-price mono">${fmtRp(state.hargaBawah)}</div>
+          <div class="tier-range">Rp20.000 &ndash; ~Rp94.000</div>
+          <div class="tier-share">Porsi volume: <b>${fmtPct(state.shareBawah)}</b> dari total tiket</div>
+        </div>
+        <div class="tier-card ${activeBand==='median'?'active-forecast':''}">
+          ${activeBand==='median'?'<div class="tier-pin">Basis Forecasting</div>':''}
+          <div class="tier-label">Kelompok 2 &middot; Median (Kisaran)</div>
+          <div class="tier-price mono">${fmtRp(state.hargaMedian)}</div>
+          <div class="tier-range">~Rp94.000 &ndash; ~Rp160.000</div>
+          <div class="tier-share">Porsi volume: <b>${fmtPct(state.shareMedian)}</b> dari total tiket</div>
+        </div>
+        <div class="tier-card ${activeBand==='atas'?'active-forecast':''}">
+          ${activeBand==='atas'?'<div class="tier-pin">Basis Forecasting</div>':''}
+          <div class="tier-label">Kelompok 3 &middot; Median Atas &ndash; Highest</div>
+          <div class="tier-price mono">${fmtRp(state.hargaAtas)}</div>
+          <div class="tier-range">~Rp160.000 &ndash; Rp175.000</div>
+          <div class="tier-share">Porsi volume: <b>${fmtPct(state.shareAtas)}</b> dari total tiket</div>
+        </div>
+      </div>`;
+      })()}
+      <div class="foot-note">
+        ⚠️ <b>Catatan asumsi:</b> forecasting di halaman-halaman berikutnya memakai <b>Harga Tiket Asumsi Rp${fmtNum(state.forecastHarga)}</b> sebagai basis tunggal — dihitung dari rata-rata tertimbang <i>Total Bayar aktual</i> (bukan cuma harga di daftar) terhadap seluruh pax, dari dokumen okupansi rute terbaru. Angka ini jatuh di dalam pita Kelompok Median, jadi masih representatif terhadap volume tengah — bukan dominan ke rute murah maupun mahal. Kelompok Bawah dan Atas tetap ditampilkan di tabel sensitivitas tiap skema supaya kamu lihat rentang terburuk/terbaiknya. Pengelompokkan 3 kelompok ini sendiri tidak berubah dari analisis sebelumnya.
+      </div>
+    </div>
+
+    <div class="insight">
+      <div class="tag">Mekanisme Pendanaan</div>
+      <h3>Kenapa campaign ini nyaris tidak butuh kas baru</h3>
+      <p>BTM saat ini membayar komisi <b>${fmtPct(state.komisiSaatIni,0)}</b> ke TBK. Alih-alih menurunkan komisi permanen seperti yang mereka minta, kita <b>menangguhkan diskusi itu</b> dan mengalihkan <b>${fmtPct(state.komisiCampaign,0)} dari komisi tersebut</b> jadi bahan bakar campaign — sisanya (${fmtPct(komisiReserveVal(),0)}) tetap murni jadi margin TBK, tidak diganggu gugat.</p>
+      <p>Karena sumber dananya "fluid" (ikut naik-turun mengikuti volume transaksi riil, bukan pagu tetap), risiko over-budget jauh lebih kecil dibanding kalau kita commit ke angka fixed dari awal. Buffer <b>${fmtRp(state.budgetPromo)}</b> hanya jaring pengaman kalau ada gap sementara — bukan andalan utama.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Parameter yang Bisa Kamu Ubah</div>
+      <div class="panel">
+        <div class="field-row">
+          <div class="field">
+            <label>Komisi Saat Ini</label>
+            <input type="number" step="0.1" value="${state.komisiSaatIni}" onchange="onNum('komisiSaatIni', this.value)">
+            <span class="hint">% ke TBK sebelum campaign</span>
+          </div>
+          <div class="field">
+            <label>Komisi untuk Campaign</label>
+            <input type="number" step="0.1" value="${state.komisiCampaign}" onchange="onNum('komisiCampaign', this.value)">
+            <span class="hint">Sisa ${fmtPct(komisiReserveVal(),1)} otomatis jadi profit TBK</span>
+          </div>
+          <div class="field">
+            <label>Harga Tiket Asumsi</label>
+            <input type="number" value="${state.forecastHarga}" onchange="setForecastHarga(this.value)">
+            <span class="hint">Rata-rata Total Bayar tertimbang pax (basis di semua skema)</span>
+          </div>
+          <div class="field">
+            <label>Budget Promo (Buffer)</label>
+            <input type="number" value="${state.budgetPromo}" onchange="onNum('budgetPromo', this.value)">
+            <span class="hint">Dana tetap, khusus AOC</span>
+          </div>
+          <div class="field">
+            <label>Target User AOC</label>
+            <input type="number" value="${state.targetAOC}" onchange="onNum('targetAOC', this.value)">
+            <span class="hint">Rata-rata pool offline Apr&ndash;Jun 2026</span>
+          </div>
+          <div class="field">
+            <label>Target User Repeat</label>
+            <input type="number" value="${state.targetRepeat}" onchange="onNum('targetRepeat', this.value)">
+            <span class="hint">Unique user WL Apr&ndash;Jun 2026</span>
+          </div>
+          <div class="field">
+            <label>Retensi Organik</label>
+            <input type="number" step="0.1" value="${state.retensiOrganik}" onchange="onNum('retensiOrganik', this.value)">
+            <span class="hint">% baseline BTM, tanpa insentif</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Dua Segmen, Dua Tujuan Berbeda</div>
+      <div class="case-grid">
+        <div class="case-card" style="grid-column:span 1.5">
+          <div class="case-tag" style="background:var(--navy)">AOC — New User</div>
+          <h4>Migrasi dari Offline ke WL Platform</h4>
+          <p>Target: pengguna yang <b>belum pernah</b> transaksi di WL Platform BTM. Didanai dari Komisi Campaign 4% + Buffer Rp10 juta. Detail di Halaman 2.</p>
+        </div>
+        <div class="case-card" style="grid-column:span 1.5">
+          <div class="case-tag" style="background:#8A5A16">Repeat — Retensi</div>
+          <h4>Pertahankan yang Sudah Pernah Transaksi</h4>
+          <p>Target: pengguna yang <b>sudah pernah</b> transaksi WL minimal 1x — beda dengan "All User". Didanai murni dari Komisi Campaign 4% saja, tanpa buffer 10 juta. Detail di Halaman 3.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>`;
+}
+
+// ===================== PAGE 2: AOC DETAILING =====================
+// ===================== GENERIC FUNNEL VISUAL (dipakai Skema 02/03 AOC & Repeat) =====================
+function renderGenericFunnel(pops, stageLabels){
+  const stops = pops.map((n,i)=>{
+    const pct = pops[0]>0 ? (n/pops[0]*100) : 0;
+    const dropoff = i>0 ? pops[i-1]-n : 0;
+    const lbl = stageLabels[i];
+    return `
+    <div class="route-stop">
+      ${i>0 ? `<div class="route-dropoff" style="left:8%">&minus;${fmtNum(dropoff)} drop</div>` : ''}
+      <div class="route-stop-dot ${i>0?'dim':''}"></div>
+      <div class="route-stop-label">Trip ${i+1}</div>
+      <div class="route-stop-name">${lbl.name}</div>
+      <div class="route-stop-n mono">${fmtNum(n)}</div>
+      <div class="route-stop-pct">${fmtPct(pct,1)} dari Trip 1</div>
+      <div class="route-stop-desc">${lbl.desc}</div>
+    </div>`;
+  }).join('');
+  return `
+  <div class="route-funnel">
+    <div class="route-line"><div class="route-line-fill" style="width:100%"></div></div>
+    <div class="route-stops">${stops}</div>
+  </div>`;
+}
+
+function renderPage2(){
+  const harga = state.forecastHarga;
+
+  const coretRows = state.aocScenarios.map(pct=>{
+    const r = computeHargaCoret(pct, harga);
+    return `<tr>
+      <td>${fmtPct(pct,0)}</td>
+      <td class="num mono">${fmtNum(r.n1)}</td>
+      <td class="num mono">${fmtRp(r.budget)}</td>
+      <td class="num mono">${fmtRp(r.komisi)}</td>
+      <td class="num mono pos">${fmtRp(r.selisih)}</td>
+      <td><span class="badge ok"><span class="dot"></span>Breakeven</span></td>
+    </tr>`;
+  }).join('');
+
+  const cashbackRows = state.aocScenarios.map(pct=>{
+    const r = computeCashbackAOC(pct, harga);
+    const safe = r.selisih>=0;
+    return `<tr>
+      <td>${fmtPct(pct,0)}</td>
+      <td class="num mono">${fmtNum(r.n1)}</td>
+      <td class="num mono">${fmtNum(r.n2)}</td>
+      <td class="num mono">${fmtRp(r.budget)}</td>
+      <td class="num mono">${fmtRp(r.komisi)}</td>
+      <td class="num mono">${fmtRp(r.totalDana)}</td>
+      <td class="num mono ${safe?'pos':'neg'}">${fmtRp(r.selisih)}</td>
+      <td><span class="badge ${safe?'ok':'warn'}"><span class="dot"></span>${safe?'Aman':'Waspada'}</span></td>
+    </tr>`;
+  }).join('');
+
+  const tierSensitivity = [
+    ['Bawah', state.hargaBawah], ['Median', state.hargaMedian], ['Atas', state.hargaAtas]
+  ].map(([label,h])=>{
+    const r100 = computeCashbackAOC(100, h);
+    const margin = h*(state.komisiCampaign/100) - state.cashbackAOC;
+    const safe = margin>=0;
+    return `<tr>
+      <td>${label} (${fmtRp(h)})</td>
+      <td class="num mono">${fmtRp(h*(state.komisiCampaign/100))}</td>
+      <td class="num mono">${fmtRp(state.cashbackAOC)}</td>
+      <td class="num mono ${safe?'pos':'neg'}">${fmtRp(margin)}/user</td>
+      <td class="num mono ${r100.selisih>=0?'pos':'neg'}">${fmtRp(r100.selisih)}</td>
+      <td><span class="badge ${safe?'ok':'warn'}"><span class="dot"></span>${safe?'Surplus':'Defisit tipis'}</span></td>
+    </tr>`;
+  }).join('');
+
+  const funnel = computeFunnel(state.funnelPct);
+  const w2 = funnel.n1>0 ? (funnel.n2/funnel.n1*100) : 0;
+  const w3 = funnel.n1>0 ? (funnel.n3/funnel.n1*100) : 0;
+
+  return `
+  <div class="page">
+    <div class="page-head">
+      <div class="page-eyebrow">02 &middot; AOC — Skema 01</div>
+      <h2>Satu Harga Coret, satu Cashback, dan sebuah lingkaran yang (kalau berhasil) tidak pernah putus</h2>
+      <p class="desc">Skema ini dirancang dua lapis: lapis pertama menarik penumpang offline untuk mencoba WL Platform, lapis kedua mendorong mereka untuk kembali — dan begitu mereka kembali, program Repeat User (Halaman 3) yang mengambil alih.</p>
+    </div>
+
+    <div class="section">
+      <div class="story">
+        <p class="lede">Trip 1: penumpang offline buka WL Platform, lihat harga sudah otomatis dicoret 4% — tidak perlu klik apapun, tidak ada syarat minimum. Setelah bayar, mereka dapat satu Voucher Cashback senilai Rp3.000 untuk trip berikutnya.</p>
+        <p>Trip 2: kalau mereka balik dan pakai voucher itu, mereka otomatis naik status jadi "Repeat User" — dan di titik ini juga, sistem memberi mereka Voucher Cashback baru senilai Rp5.000 dari program Repeat (bukan dari budget AOC). Trip 3: kalau mereka pakai voucher itu lagi, siklusnya berlanjut sebagai bagian dari program Repeat yang sifatnya on-going.</p>
+      </div>
+    </div>
+
+    <div class="insight">
+      <div class="tag">Kenapa Bukan 2x Komisi</div>
+      <h3>Setiap trip membayar treatment-nya sendiri</h3>
+      <p>Trip 1 menghasilkan komisi yang <b>sepenuhnya dipakai membiayai Harga Coret trip itu sendiri</b> — tidak ada sisa yang bisa "dipinjam" untuk trip 2. Trip 2 punya komisinya sendiri, dan itu yang membiayai Cashback Rp3.000. Karena itu, hitungan di halaman ini <b>1x komisi per 1x biaya</b> — beda dengan program Repeat di Halaman 3 yang memang berdiri sendiri (di situ, 2x baru relevan).</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Parameter AOC</div>
+      <div class="panel">
+        <div class="field-row">
+          <div class="field">
+            <label>Harga Tiket Asumsi</label>
+            <input type="number" value="${harga}" onchange="setForecastHarga(this.value)">
+            <span class="hint">Default: Median (${fmtRp(state.hargaMedian)})</span>
+          </div>
+          <div class="field">
+            <label>Harga Coret Trip 1</label>
+            <input type="number" step="0.1" value="${state.hargaCoretPct}" onchange="onNum('hargaCoretPct', this.value)">
+            <span class="hint">% dari harga tiket, semua rute, tanpa cap</span>
+          </div>
+          <div class="field">
+            <label>Cashback Trip 2 (AOC)</label>
+            <input type="number" value="${state.cashbackAOC}" onchange="onNum('cashbackAOC', this.value)">
+            <span class="hint">Rp flat, redeem di trip 2</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="subtabbar">
+      <button class="subtabbtn ${state.aocSubTab==='coret'?'active':''}" onclick="setAocSubTab('coret')">🏷️ Harga Coret (Trip 1)</button>
+      <button class="subtabbtn ${state.aocSubTab==='cashback'?'active':''}" onclick="setAocSubTab('cashback')">🎟️ Cashback AOC (Trip 2)</button>
+      <button class="subtabbtn ${state.aocSubTab==='funnel'?'active':''}" onclick="setAocSubTab('funnel')">🚌 Funnel &amp; Case-by-Case</button>
+    </div>
+
+    ${state.aocSubTab==='coret' ? `
+    <div class="section">
+      <div class="panel">
+        <div class="section-title" style="border:none;padding:0;margin-bottom:6px">Forecasting Harga Coret — Migrasi 10% s.d. 100%</div>
+        <p style="font-size:13px;color:var(--ink-soft);margin-bottom:16px">Karena besaran coret (${fmtPct(state.hargaCoretPct,0)}) persis sama dengan rate Komisi Campaign, budget dan komisi akan selalu sama persis di skenario manapun — layer ini <b>self-funding by design</b>, bukan kebetulan.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Target Migrasi</th><th class="num">Jumlah Pax (N1)</th><th class="num">Budget Dibutuhkan</th><th class="num">Komisi Terkumpul</th><th class="num">Selisih</th><th>Status</th></tr></thead>
+            <tbody>${coretRows}</tbody>
+          </table>
+        </div>
+        <div class="foot-note">Berlaku sama di harga berapapun (Bawah/Median/Atas) — karena Budget dan Komisi dihitung dari basis yang identik (Harga × ${fmtPct(state.hargaCoretPct,0)} × Jumlah Pax).</div>
+      </div>
+    </div>
+    ` : ''}
+
+    ${state.aocSubTab==='cashback' ? `
+    <div class="section">
+      <div class="panel">
+        <div class="section-title" style="border:none;padding:0;margin-bottom:6px">Forecasting Cashback AOC — basis Harga Median</div>
+        <p style="font-size:13px;color:var(--ink-soft);margin-bottom:16px">N2 (jumlah yang redeem cashback di trip 2) dihitung dari N1 &times; Retensi Organik (${fmtPct(state.retensiOrganik,0)}) — bukan asumsi 100% orang balik.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Target Migrasi</th><th class="num">N1 (Trip 1)</th><th class="num">N2 (Redeem Trip 2)</th><th class="num">Budget Dibutuhkan</th><th class="num">Komisi Terkumpul</th><th class="num">Total Dana (+Buffer)</th><th class="num">Selisih</th><th>Status</th></tr></thead>
+            <tbody>${cashbackRows}</tbody>
+          </table>
+        </div>
+        <div class="foot-note"><b>Total Dana</b> = Buffer Rp10jt + Komisi Terkumpul dari trip 2. Karena Harga Coret sudah balance sendiri, kesehatan budget AOC keseluruhan cuma ditentukan oleh margin di layer Cashback ini.</div>
+      </div>
+
+      <div class="panel" style="margin-top:16px">
+        <div class="section-title" style="border:none;padding:0;margin-bottom:6px">Sensitivitas 3 Kelompok Harga — di Migrasi 100% (skenario terberat)</div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Kelompok Harga</th><th class="num">Komisi/Trip 2</th><th class="num">Cashback</th><th class="num">Margin/User</th><th class="num">Selisih Total @100%</th><th>Status</th></tr></thead>
+            <tbody>${tierSensitivity}</tbody>
+          </table>
+        </div>
+        <div class="foot-note">
+          ⚠️ Di kelompok harga <b>Bawah</b>, margin per user sedikit negatif (cashback Rp3.000 sedikit lebih besar dari komisi 4%-nya) — tapi berkat buffer Rp10 juta, total selisih tetap positif bahkan di migrasi 100%. Titik breakeven buffer baru tercapai di ~52.000 redeemer trip-2 — jauh di atas skala target kita saat ini (${fmtNum(state.targetAOC)} pax).
+        </div>
+      </div>
+    </div>
+    ` : ''}
+
+    ${state.aocSubTab==='funnel' ? `
+    <div class="section">
+      <div class="panel">
+        <div class="field-row" style="max-width:340px;margin-bottom:8px">
+          <div class="field">
+            <label>Ilustrasi di Target Migrasi</label>
+            <select onchange="setFunnelPct(this.value)">
+              ${state.aocScenarios.map(p=>`<option value="${p}" ${state.funnelPct===p?'selected':''}>${fmtPct(p,0)}</option>`).join('')}
+            </select>
+          </div>
+        </div>
+        <div class="route-funnel">
+          <div class="route-line">
+            <div class="route-line-fill" style="width:100%"></div>
+          </div>
+          <div class="route-stops">
+            <div class="route-stop">
+              <div class="route-stop-dot"></div>
+              <div class="route-stop-label">Trip 1</div>
+              <div class="route-stop-name">Harga Coret 4%</div>
+              <div class="route-stop-n mono">${fmtNum(funnel.n1)}</div>
+              <div class="route-stop-pct">100% dari target migrasi</div>
+              <div class="route-stop-desc">Semua yang migrasi otomatis kena harga coret — tidak ada syarat.</div>
+            </div>
+            <div class="route-stop">
+              <div class="route-dropoff" style="left:14%">&minus;${fmtNum(funnel.n1-funnel.n2)} drop</div>
+              <div class="route-stop-dot"></div>
+              <div class="route-stop-label">Trip 2</div>
+              <div class="route-stop-name">Redeem Cashback AOC</div>
+              <div class="route-stop-n mono">${fmtNum(funnel.n2)}</div>
+              <div class="route-stop-pct">${fmtPct(w2,1)} dari Trip 1 (basis retensi organik)</div>
+              <div class="route-stop-desc">Dapat Rp3.000 cashback AOC, sekaligus mulai berstatus Repeat User.</div>
+            </div>
+            <div class="route-stop">
+              <div class="route-dropoff" style="left:14%">&minus;${fmtNum(funnel.n2-funnel.n3)} drop</div>
+              <div class="route-stop-dot dim"></div>
+              <div class="route-stop-label">Trip 3</div>
+              <div class="route-stop-name">Masuk Loop Repeat</div>
+              <div class="route-stop-n mono">${fmtNum(funnel.n3)}</div>
+              <div class="route-stop-pct">${fmtPct(w3,1)} dari Trip 1</div>
+              <div class="route-stop-desc">Redeem cashback Rp5.000 dari program Repeat — mulai siklus on-going (Halaman 3).</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-grid">
+        <div class="case-card">
+          <div class="case-tag" style="background:var(--deficit)">Case A</div>
+          <h4>Berhenti di Trip 1</h4>
+          <div class="case-n mono">${fmtNum(funnel.caseA)}</div>
+          <div class="case-pct">${fmtPct(funnel.n1?funnel.caseA/funnel.n1*100:0,1)} dari total migrasi</div>
+          <p style="margin-top:10px">Cuma menikmati Harga Coret sekali, tidak pernah pakai voucher cashback-nya. Cost buat kita: hampir nol (self-funding), tapi juga belum tentu berhasil "menempel" ke platform.</p>
+        </div>
+        <div class="case-card">
+          <div class="case-tag" style="background:var(--amber)">Case B</div>
+          <h4>Sampai di Trip 2, Berhenti di Situ</h4>
+          <div class="case-n mono">${fmtNum(funnel.caseB)}</div>
+          <div class="case-pct">${fmtPct(funnel.n1?funnel.caseB/funnel.n1*100:0,1)} dari total migrasi</div>
+          <p style="margin-top:10px">Redeem cashback Rp3.000 AOC, sempat kepegang statusnya, tapi tidak lanjut ke voucher Repeat-nya. Ini populasi yang paling perlu di-follow-up lebih lanjut.</p>
+        </div>
+        <div class="case-card">
+          <div class="case-tag" style="background:var(--surplus)">Case C</div>
+          <h4>Lanjut ke Trip 3 — Masuk Loop</h4>
+          <div class="case-n mono">${fmtNum(funnel.caseC)}</div>
+          <div class="case-pct">${fmtPct(funnel.n1?funnel.caseC/funnel.n1*100:0,1)} dari total migrasi</div>
+          <p style="margin-top:10px">Ini kelompok paling berharga — sudah 3x transaksi dan mulai terbiasa. Dari titik ini seterusnya, mereka ditangani oleh ekonomi program Repeat (Halaman 3), bukan lagi budget AOC.</p>
+        </div>
+      </div>
+      <div class="foot-note">Drop-off antar trip dihitung pakai <b>Retensi Organik BTM (${fmtPct(state.retensiOrganik,0)})</b> — bukan asumsi optimis. Kalau insentif cashback benar-benar mengubah perilaku, angka Case B dan C di lapangan seharusnya lebih tinggi dari proyeksi ini; itu justru jadi bukti campaign bekerja.</div>
+    </div>
+    ` : ''}
+
+  </div>`;
+}
+
+// ===================== AOC SKEMA 02 — CHAINED PROMO (3 VOUCHER) =====================
+function renderPage_AOC2(){
+  const harga = state.forecastHarga;
+  const vouchers = state.aoc2Vouchers;
+  const totalVoucher = vouchers.reduce((a,b)=>a+b,0);
+
+  const rows = state.aocScenarios.map(pct=>{
+    const r = computeChainedAOC(pct, harga, vouchers);
+    return `<tr>
+      <td>${fmtPct(pct,0)}</td>
+      <td class="num mono">${fmtNum(r.n1)}</td>
+      <td class="num mono">${fmtRp(r.totalBudget)}</td>
+      <td class="num mono">${fmtRp(r.totalKomisi)}</td>
+      <td class="num mono">${fmtRp(r.totalDana)}</td>
+      <td class="num mono ${r.surplus?'pos':'neg'}">${fmtRp(r.selisih)}</td>
+      <td><span class="badge ${r.surplus?'ok':'warn'}"><span class="dot"></span>${r.surplus?'Aman':'Waspada'}</span></td>
+    </tr>`;
+  }).join('');
+
+  const fr = computeChainedAOC(state.aoc2Pct, harga, vouchers);
+  const stageLabels = [
+    {name:'Harga Coret 4%', desc:'Semua yang migrasi otomatis kena harga coret.'},
+    {name:`Redeem V1 (${fmtRp(vouchers[0])})`, desc:'Voucher pertama dari total 3 yang langsung didapat di Trip 1.'},
+    {name:`Redeem V2 (${fmtRp(vouchers[1])})`, desc:'Lanjut pakai voucher kedua.'},
+    {name:`Redeem V3 (${fmtRp(vouchers[2])})`, desc:'Voucher terakhir — setelah ini masuk siklus Repeat biasa.'},
+  ];
+
+  return `
+  <div class="page">
+    <div class="page-head">
+      <div class="page-eyebrow">03 &middot; AOC — Skema 02 &ldquo;Chained Promo&rdquo;</div>
+      <h2>Bukan satu voucher — tiga voucher yang mengunci empat kali naik</h2>
+      <p class="desc">Alih-alih satu cashback lepas seperti Skema 01, di sini penumpang baru langsung dikasih <b>3 voucher sekaligus</b> di Trip 1 — tapi cuma bisa dipakai satu per transaksi. Efeknya: mereka "terkunci" ke rencana 4 kali perjalanan, bukan cuma dua.</p>
+    </div>
+
+    <div class="insight">
+      <div class="tag">Mekanisme Chained Promo</div>
+      <h3>3 voucher, senilai total ${fmtRp(totalVoucher)}, dipakai satu-satu</h3>
+      <p>Trip 1: Harga Coret 4% (self-funding) + langsung terima 3 Voucher Cashback (V1=${fmtRp(vouchers[0])}, V2=${fmtRp(vouchers[1])}, V3=${fmtRp(vouchers[2])}). Trip 2 pakai V1, Trip 3 pakai V2, Trip 4 pakai V3 — total <b>4 kali perjalanan</b> dari satu keputusan migrasi.</p>
+      <p>Pendanaannya tetap mengikuti prinsip yang sama seperti Skema 01: tiap trip membiayai voucher yang di-redeem SAAT ITU dari komisinya sendiri — bukan akumulasi dari trip sebelumnya.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Parameter Skema 02</div>
+      <div class="panel">
+        <div class="field-row">
+          <div class="field"><label>Harga Tiket Asumsi</label><input type="number" value="${harga}" onchange="setForecastHarga(this.value)"></div>
+          <div class="field"><label>Voucher 1 (Trip 2)</label><input type="number" value="${vouchers[0]}" onchange="setVoucher('aoc2Vouchers',0,this.value)"></div>
+          <div class="field"><label>Voucher 2 (Trip 3)</label><input type="number" value="${vouchers[1]}" onchange="setVoucher('aoc2Vouchers',1,this.value)"></div>
+          <div class="field"><label>Voucher 3 (Trip 4)</label><input type="number" value="${vouchers[2]}" onchange="setVoucher('aoc2Vouchers',2,this.value)"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="panel">
+        <div class="section-title" style="border:none;padding:0;margin-bottom:6px">Forecasting Gabungan (Coret + 3 Voucher) — Migrasi 10% s.d. 100%</div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Target Migrasi</th><th class="num">N1 (Trip 1)</th><th class="num">Total Budget</th><th class="num">Total Komisi</th><th class="num">Total Dana (+Buffer)</th><th class="num">Selisih</th><th>Status</th></tr></thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
+        <div class="foot-note">Total Budget = Harga Coret + (N2&times;V1 + N3&times;V2 + N4&times;V3). Total Komisi = Komisi Coret (self-funding) + (N2+N3+N4)&times;Harga&times;4%.</div>
+      </div>
+
+      <div class="panel" style="margin-top:16px">
+        <div class="section-title" style="border:none;padding:0;margin-bottom:6px">Sensitivitas 3 Kelompok Harga — di Migrasi 100% (skenario terberat)</div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Kelompok Harga</th><th class="num">N1</th><th class="num">Total Budget</th><th class="num">Total Dana (+Buffer)</th><th class="num">Selisih</th><th>Status</th></tr></thead>
+            <tbody>${[['Bawah',state.hargaBawah],['Median',state.hargaMedian],['Atas',state.hargaAtas]].map(([label,h])=>{
+              const r100 = computeChainedAOC(100, h, vouchers);
+              return `<tr>
+                <td>${label} (${fmtRp(h)})</td>
+                <td class="num mono">${fmtNum(r100.n1)}</td>
+                <td class="num mono">${fmtRp(r100.totalBudget)}</td>
+                <td class="num mono">${fmtRp(r100.totalDana)}</td>
+                <td class="num mono ${r100.surplus?'pos':'neg'}">${fmtRp(r100.selisih)}</td>
+                <td><span class="badge ${r100.surplus?'ok':'warn'}"><span class="dot"></span>${r100.surplus?'Aman':'Waspada'}</span></td>
+              </tr>`;
+            }).join('')}</tbody>
+          </table>
+        </div>
+        <div class="foot-note">✅ Skema 02 aman di ketiga kelompok harga, bahkan di migrasi 100% — beda dengan Skema 03 (lihat halaman berikutnya) yang mulai berisiko di kelompok harga termurah.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="panel">
+        <div class="field-row" style="max-width:280px;margin-bottom:8px">
+          <div class="field"><label>Ilustrasi di Migrasi</label>
+            <select onchange="setSchemePct('aoc2Pct', this.value)">
+              ${state.aocScenarios.map(p=>`<option value="${p}" ${state.aoc2Pct===p?'selected':''}>${fmtPct(p,0)}</option>`).join('')}
+            </select>
+          </div>
+        </div>
+        ${renderGenericFunnel(fr.pops, stageLabels)}
+      </div>
+      <div class="foot-note">Drop-off tiap tahap pakai Retensi Organik BTM (${fmtPct(state.retensiOrganik,0)}) — dari ${fmtNum(fr.n1)} yang mulai di Trip 1, hanya sekitar ${fmtNum(fr.pops[fr.pops.length-1])} (${fmtPct(fr.n1?fr.pops[fr.pops.length-1]/fr.n1*100:0,1)}) yang diproyeksikan menuntaskan seluruh 4 trip.</div>
+    </div>
+
+  </div>`;
+}
+
+// ===================== AOC SKEMA 03 — CHAINED PROMO (5 VOUCHER) =====================
+function renderPage_AOC3(){
+  const harga = state.forecastHarga;
+  const vouchers = state.aoc3Vouchers;
+  const totalVoucher = vouchers.reduce((a,b)=>a+b,0);
+
+  const rows = state.aocScenarios.map(pct=>{
+    const r = computeChainedAOC(pct, harga, vouchers);
+    return `<tr>
+      <td>${fmtPct(pct,0)}</td>
+      <td class="num mono">${fmtNum(r.n1)}</td>
+      <td class="num mono">${fmtRp(r.totalBudget)}</td>
+      <td class="num mono">${fmtRp(r.totalKomisi)}</td>
+      <td class="num mono">${fmtRp(r.totalDana)}</td>
+      <td class="num mono ${r.surplus?'pos':'neg'}">${fmtRp(r.selisih)}</td>
+      <td><span class="badge ${r.surplus?'ok':'warn'}"><span class="dot"></span>${r.surplus?'Aman':'Waspada'}</span></td>
+    </tr>`;
+  }).join('');
+
+  const fr = computeChainedAOC(state.aoc3Pct, harga, vouchers);
+  const stageLabels = [
+    {name:'Harga Coret 4%', desc:'Semua yang migrasi otomatis kena harga coret.'},
+    {name:`Redeem V1 (${fmtRp(vouchers[0])})`, desc:'Voucher pertama dari 5 yang langsung didapat di Trip 1.'},
+    {name:`Redeem V2 (${fmtRp(vouchers[1])})`, desc:'Voucher kedua.'},
+    {name:`Redeem V3 (${fmtRp(vouchers[2])})`, desc:'Voucher ketiga.'},
+    {name:`Redeem V4 (${fmtRp(vouchers[3])})`, desc:'Voucher keempat.'},
+    {name:`Redeem V5 (${fmtRp(vouchers[4])})`, desc:'Voucher terakhir — setelah ini masuk siklus Repeat biasa.'},
+  ];
+
+  return `
+  <div class="page">
+    <div class="page-head">
+      <div class="page-eyebrow">04 &middot; AOC — Skema 03 &ldquo;Chained Promo&rdquo;</div>
+      <h2>Versi paling ambisius: lima voucher, enam kali naik</h2>
+      <p class="desc">Skema paling agresif dari ketiganya — total nilai voucher <b>${fmtRp(totalVoucher)}</b>, dipecah jadi 5 keping berbeda nilai (${vouchers.map(v=>fmtRp(v)).join(', ')}) yang mengunci penumpang baru ke rencana 6 kali perjalanan.</p>
+    </div>
+
+    <div class="insight">
+      <div class="tag">Trade-off yang Perlu Disadari</div>
+      <h3>Makin panjang rantainya, makin sedikit yang bertahan sampai akhir</h3>
+      <p>Semakin banyak trip yang disyaratkan, retensi organik (${fmtPct(state.retensiOrganik,0)}) "menggerus" populasi di tiap tahap — di skema ini, cuma sekitar ${fmtPct(Math.pow(state.retensiOrganik/100,5)*100,2)} dari populasi awal yang diproyeksikan menuntaskan sampai Trip 6. Skema ini cocok kalau tujuannya menguji seberapa jauh insentif bisa mengubah perilaku, bukan untuk dijadikan asumsi konservatif utama.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Parameter Skema 03</div>
+      <div class="panel">
+        <div class="field-row">
+          <div class="field"><label>Harga Tiket Asumsi</label><input type="number" value="${harga}" onchange="setForecastHarga(this.value)"></div>
+          <div class="field"><label>V1 (Trip 2)</label><input type="number" value="${vouchers[0]}" onchange="setVoucher('aoc3Vouchers',0,this.value)"></div>
+          <div class="field"><label>V2 (Trip 3)</label><input type="number" value="${vouchers[1]}" onchange="setVoucher('aoc3Vouchers',1,this.value)"></div>
+          <div class="field"><label>V3 (Trip 4)</label><input type="number" value="${vouchers[2]}" onchange="setVoucher('aoc3Vouchers',2,this.value)"></div>
+          <div class="field"><label>V4 (Trip 5)</label><input type="number" value="${vouchers[3]}" onchange="setVoucher('aoc3Vouchers',3,this.value)"></div>
+          <div class="field"><label>V5 (Trip 6)</label><input type="number" value="${vouchers[4]}" onchange="setVoucher('aoc3Vouchers',4,this.value)"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="panel">
+        <div class="section-title" style="border:none;padding:0;margin-bottom:6px">Forecasting Gabungan (Coret + 5 Voucher) — Migrasi 10% s.d. 100%</div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Target Migrasi</th><th class="num">N1 (Trip 1)</th><th class="num">Total Budget</th><th class="num">Total Komisi</th><th class="num">Total Dana (+Buffer)</th><th class="num">Selisih</th><th>Status</th></tr></thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
+        <div class="foot-note">Total Budget = Harga Coret + (N2&times;V1 + ... + N6&times;V5). Total Komisi = Komisi Coret (self-funding) + (N2+...+N6)&times;Harga&times;4%.</div>
+      </div>
+
+      <div class="panel" style="margin-top:16px">
+        <div class="section-title" style="border:none;padding:0;margin-bottom:6px">Sensitivitas 3 Kelompok Harga — di Migrasi 100% (skenario terberat)</div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Kelompok Harga</th><th class="num">N1</th><th class="num">Total Budget</th><th class="num">Total Dana (+Buffer)</th><th class="num">Selisih</th><th>Status</th></tr></thead>
+            <tbody>${[['Bawah',state.hargaBawah],['Median',state.hargaMedian],['Atas',state.hargaAtas]].map(([label,h])=>{
+              const r100 = computeChainedAOC(100, h, vouchers);
+              return `<tr class="${!r100.surplus?'highlight-row':''}">
+                <td>${label} (${fmtRp(h)})</td>
+                <td class="num mono">${fmtNum(r100.n1)}</td>
+                <td class="num mono">${fmtRp(r100.totalBudget)}</td>
+                <td class="num mono">${fmtRp(r100.totalDana)}</td>
+                <td class="num mono ${r100.surplus?'pos':'neg'}">${fmtRp(r100.selisih)}</td>
+                <td><span class="badge ${r100.surplus?'ok':'warn'}"><span class="dot"></span>${r100.surplus?'Aman':'Waspada'}</span></td>
+              </tr>`;
+            }).join('')}</tbody>
+          </table>
+        </div>
+        <div class="foot-note">
+          ⚠️ <b>Beda dengan Skema 01 dan 02, Skema 03 di kelompok harga Bawah mulai defisit tipis begitu migrasi melewati ~93%</b> — rantai 5 voucher (total Rp20.000) sedikit lebih berat dari yang bisa ditanggung komisi trip di rute termurah. Di kelompok Median dan Atas, skema ini tetap aman sampai 100%. Kalau mau tetap jalankan Skema 03 secara agresif (&gt;93% migrasi) di rute-rute murah, pertimbangkan turunkan salah satu nilai voucher atau siapkan buffer tambahan di luar Rp10 juta.
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="panel">
+        <div class="field-row" style="max-width:280px;margin-bottom:8px">
+          <div class="field"><label>Ilustrasi di Migrasi</label>
+            <select onchange="setSchemePct('aoc3Pct', this.value)">
+              ${state.aocScenarios.map(p=>`<option value="${p}" ${state.aoc3Pct===p?'selected':''}>${fmtPct(p,0)}</option>`).join('')}
+            </select>
+          </div>
+        </div>
+        ${renderGenericFunnel(fr.pops, stageLabels)}
+      </div>
+      <div class="foot-note">Dari ${fmtNum(fr.n1)} yang mulai di Trip 1, proyeksi yang menuntaskan seluruh 6 trip cuma ${fmtNum(fr.pops[fr.pops.length-1])} (${fmtPct(fr.n1?fr.pops[fr.pops.length-1]/fr.n1*100:0,2)}) — populasi kecil, tapi paling loyal.</div>
+    </div>
+
+  </div>`;
+}
+
+// ===================== PAGE 3: REPEAT DETAILING =====================
+function renderPage3(){
+  const harga = state.forecastHarga;
+  const repeatRows = state.repeatScenarios.map(pct=>{
+    const r = computeRepeat(pct, harga);
+    const safe = r.profit>=0;
+    return `<tr>
+      <td>${fmtPct(pct,0)}</td>
+      <td class="num mono">${fmtNum(r.n)}</td>
+      <td class="num mono">${fmtRp(r.budget)}</td>
+      <td class="num mono">${fmtRp(r.komisi)} <span style="font-size:9px;color:var(--ink-soft)">(2x trip)</span></td>
+      <td class="num mono ${safe?'pos':'neg'}">${fmtRp(r.profit)}</td>
+      <td><span class="badge ${safe?'ok':'warn'}"><span class="dot"></span>${safe?'Profit':'Rugi'}</span></td>
+    </tr>`;
+  }).join('');
+
+  const tierSens = [
+    ['Bawah', state.hargaBawah], ['Median', state.hargaMedian], ['Atas', state.hargaAtas]
+  ].map(([label,h])=>{
+    const r100 = computeRepeat(100, h);
+    return `<tr>
+      <td>${label} (${fmtRp(h)})</td>
+      <td class="num mono">${fmtRp(h*(state.komisiCampaign/100)*2)}</td>
+      <td class="num mono">${fmtRp(state.cashbackRepeat)}</td>
+      <td class="num mono ${r100.marginPerUser>=0?'pos':'neg'}">${fmtRp(r100.marginPerUser)}/user</td>
+      <td class="num mono ${r100.profit>=0?'pos':'neg'}">${fmtRp(r100.profit)}</td>
+      <td><span class="badge ${r100.profit>=0?'ok':'warn'}"><span class="dot"></span>${r100.profit>=0?'Sehat':'Waspada'}</span></td>
+    </tr>`;
+  }).join('');
+
+  return `
+  <div class="page">
+    <div class="page-head">
+      <div class="page-eyebrow">05 &middot; Repeat — Skema 01</div>
+      <h2>Bukan akuisisi lagi — ini soal mempertahankan yang sudah percaya</h2>
+      <p class="desc">Target di halaman ini adalah user yang <b>sudah pernah</b> transaksi WL minimal satu kali — beda dengan "All User" yang mencampur semua orang. Programnya berdiri sendiri, dan sengaja dirancang untuk tidak menyentuh Buffer Rp10 juta sama sekali.</p>
+    </div>
+
+    <div class="section">
+      <div class="story">
+        <p class="lede">Program ini sederhana: transaksi pertama (trip 1) dapat Voucher Cashback Rp5.000, baru bisa dipakai di transaksi kedua (trip 2).</p>
+        <p>Bedanya dengan Cashback AOC di Halaman 2: di sini trip 1 <b>tidak</b> punya biaya lain yang harus dibayar duluan (tidak ada Harga Coret yang menyerap komisinya). Karena trip 1 "bersih" tanpa klaim lain, komisinya bebas dipakai membantu danai cashback — jadi total dana yang tersedia adalah <b>komisi dari 2 trip sekaligus</b> (trip 1 + trip 2), bukan cuma 1 trip seperti di AOC.</p>
+        </div>
+    </div>
+
+    <div class="insight">
+      <div class="tag">Sumber Dana</div>
+      <h3>100% dari komisi 4% — nol dari Buffer Rp10 juta</h3>
+      <p>Buffer Rp10 juta itu dedicated untuk AOC, karena tugasnya menarik orang yang belum pernah coba WL Platform sama sekali — risikonya lebih tinggi, jadi butuh jaring pengaman kas. Program Repeat ini menyasar orang yang <b>sudah percaya</b>, jadi cukup dibiayai dari fleksibilitas komisi 4% saja tanpa perlu kas tambahan.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Parameter Repeat User</div>
+      <div class="panel">
+        <div class="field-row">
+          <div class="field">
+            <label>Harga Rute Asumsi</label>
+            <input type="number" value="${harga}" onchange="setForecastHarga(this.value)">
+            <span class="hint">Sama dengan basis di Halaman 2 (Median)</span>
+          </div>
+          <div class="field">
+            <label>Cashback Repeat</label>
+            <input type="number" value="${state.cashbackRepeat}" onchange="onNum('cashbackRepeat', this.value)">
+            <span class="hint">Rp flat, redeem di trip 2 (program ini)</span>
+          </div>
+          <div class="field">
+            <label>Target Repeat User</label>
+            <input type="number" value="${state.targetRepeat}" onchange="onNum('targetRepeat', this.value)">
+            <span class="hint">Unique user WL, sudah pernah transaksi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="panel">
+        <div class="section-title" style="border:none;padding:0;margin-bottom:6px">Forecasting Repeat — Usage 10% s.d. 100%</div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Target Usage</th><th class="num">Jumlah Pax</th><th class="num">Budget Dibutuhkan</th><th class="num">Komisi Terkumpul</th><th class="num">Profit</th><th>Status</th></tr></thead>
+            <tbody>${repeatRows}</tbody>
+          </table>
+        </div>
+        <div class="foot-note">Profit di sini murni margin TBK dari sisa komisi setelah cashback dibayar — bukan diambil dari Buffer 10 juta, dan tidak dipakai untuk apapun di luar program ini.</div>
+      </div>
+
+      <div class="panel" style="margin-top:16px">
+        <div class="section-title" style="border:none;padding:0;margin-bottom:6px">Sensitivitas 3 Kelompok Harga — di Usage 100%</div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Kelompok Harga</th><th class="num">Komisi 2 Trip</th><th class="num">Cashback</th><th class="num">Margin/User</th><th class="num">Profit Total @100%</th><th>Status</th></tr></thead>
+            <tbody>${tierSens}</tbody>
+          </table>
+        </div>
+        <div class="foot-note">Berbeda dengan Cashback AOC, program Repeat tetap <b>positif di semua kelompok harga</b> — termasuk rute termurah — karena dananya dari 2 trip sekaligus, bukan 1.</div>
+      </div>
+    </div>
+
+  </div>`;
+}
+
+// ===================== REPEAT SKEMA 02 — 3 VOUCHER =====================
+function renderPage_Repeat2(){
+  const harga = state.forecastHarga;
+  const vouchers = state.repeat2Vouchers;
+  const totalVoucher = vouchers.reduce((a,b)=>a+b,0);
+
+  const rows = state.repeatScenarios.map(pct=>{
+    const r = computeChainedRepeat(pct, harga, vouchers);
+    return `<tr>
+      <td>${fmtPct(pct,0)}</td>
+      <td class="num mono">${fmtNum(r.n1)}</td>
+      <td class="num mono">${fmtRp(r.budget)}</td>
+      <td class="num mono">${fmtRp(r.komisi)} <span style="font-size:9px;color:var(--ink-soft)">(4 trip)</span></td>
+      <td class="num mono ${r.surplus?'pos':'neg'}">${fmtRp(r.profit)}</td>
+      <td><span class="badge ${r.surplus?'ok':'warn'}"><span class="dot"></span>${r.surplus?'Profit':'Rugi'}</span></td>
+    </tr>`;
+  }).join('');
+
+  const fr = computeChainedRepeat(state.repeat2Pct, harga, vouchers);
+  const stageLabels = [
+    {name:'Kualifikasi (Earn 3 Voucher)', desc:'Transaksi pertama sebagai Repeat User — tanpa biaya, langsung dapat 3 voucher.'},
+    {name:`Redeem V1 (${fmtRp(vouchers[0])})`, desc:'Voucher pertama dipakai.'},
+    {name:`Redeem V2 (${fmtRp(vouchers[1])})`, desc:'Voucher kedua dipakai.'},
+    {name:`Redeem V3 (${fmtRp(vouchers[2])})`, desc:'Voucher terakhir — siklus retensi selesai untuk periode ini.'},
+  ];
+
+  return `
+  <div class="page">
+    <div class="page-head">
+      <div class="page-eyebrow">06 &middot; Repeat — Skema 02</div>
+      <h2>Tiga voucher, satu tujuan: bikin kebiasaan naik BTM makin lekat</h2>
+      <p class="desc">Perluasan dari Skema 01 — bukan cuma satu cashback, tapi tiga voucher @${fmtRp(vouchers[0])} yang dipakai berurutan. Total nilai <b>${fmtRp(totalVoucher)}</b>, mengunci ke rencana 4 kali perjalanan.</p>
+    </div>
+
+    <div class="insight">
+      <div class="tag">Kenapa Tetap 4 Trip Sekaligus Danai</div>
+      <h3>Trip 1 tetap "gratis klaim" — makin banyak trip, makin besar pool komisi yang terkumpul</h3>
+      <p>Sama seperti Skema 01, Trip 1 di sini murni transaksi kualifikasi tanpa biaya campaign lain — jadi komisinya "nganggur" dan ikut membantu danai voucher-voucher berikutnya. Karena itu <b>Total Komisi Terkumpul = seluruh 4 trip</b> (bukan cuma yang redeem), sementara Total Budget cuma dari 3 trip yang benar-benar redeem voucher.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Parameter Repeat Skema 02</div>
+      <div class="panel">
+        <div class="field-row">
+          <div class="field"><label>Harga Rute Asumsi</label><input type="number" value="${harga}" onchange="setForecastHarga(this.value)"></div>
+          <div class="field"><label>Voucher 1</label><input type="number" value="${vouchers[0]}" onchange="setVoucher('repeat2Vouchers',0,this.value)"></div>
+          <div class="field"><label>Voucher 2</label><input type="number" value="${vouchers[1]}" onchange="setVoucher('repeat2Vouchers',1,this.value)"></div>
+          <div class="field"><label>Voucher 3</label><input type="number" value="${vouchers[2]}" onchange="setVoucher('repeat2Vouchers',2,this.value)"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="panel">
+        <div class="section-title" style="border:none;padding:0;margin-bottom:6px">Forecasting Repeat Skema 02 — Usage 10% s.d. 100%</div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Target Usage</th><th class="num">Jumlah Pax (N1)</th><th class="num">Budget Dibutuhkan</th><th class="num">Komisi Terkumpul</th><th class="num">Profit</th><th>Status</th></tr></thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
+        <div class="foot-note">100% dari Komisi 4% — tidak menyentuh Buffer Rp10 juta yang dedicated untuk AOC.</div>
+      </div>
+
+      <div class="panel" style="margin-top:16px">
+        <div class="section-title" style="border:none;padding:0;margin-bottom:6px">Sensitivitas 3 Kelompok Harga — di Usage 100%</div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Kelompok Harga</th><th class="num">N1</th><th class="num">Budget</th><th class="num">Komisi (4 trip)</th><th class="num">Profit</th><th>Status</th></tr></thead>
+            <tbody>${[['Bawah',state.hargaBawah],['Median',state.hargaMedian],['Atas',state.hargaAtas]].map(([label,h])=>{
+              const r100 = computeChainedRepeat(100, h, vouchers);
+              return `<tr>
+                <td>${label} (${fmtRp(h)})</td>
+                <td class="num mono">${fmtNum(r100.n1)}</td>
+                <td class="num mono">${fmtRp(r100.budget)}</td>
+                <td class="num mono">${fmtRp(r100.komisi)}</td>
+                <td class="num mono ${r100.surplus?'pos':'neg'}">${fmtRp(r100.profit)}</td>
+                <td><span class="badge ${r100.surplus?'ok':'warn'}"><span class="dot"></span>${r100.surplus?'Aman':'Waspada'}</span></td>
+              </tr>`;
+            }).join('')}</tbody>
+          </table>
+        </div>
+        <div class="foot-note">✅ Aman di ketiga kelompok harga bahkan di usage 100% — pola yang sama dengan Repeat Skema 01, karena trip pertama tetap "gratis klaim" dan komisinya ikut menopang voucher-voucher berikutnya.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="panel">
+        <div class="field-row" style="max-width:280px;margin-bottom:8px">
+          <div class="field"><label>Ilustrasi di Usage</label>
+            <select onchange="setSchemePct('repeat2Pct', this.value)">
+              ${state.repeatScenarios.map(p=>`<option value="${p}" ${state.repeat2Pct===p?'selected':''}>${fmtPct(p,0)}</option>`).join('')}
+            </select>
+          </div>
+        </div>
+        ${renderGenericFunnel(fr.pops, stageLabels)}
+      </div>
+      <div class="foot-note">Selalu profitable di setiap tahap karena komisi terkumpul dari seluruh 4 trip, sementara biaya cuma dari 3 trip yang redeem.</div>
+    </div>
+
+  </div>`;
+}
+
+// ===================== PAGE 4: SUMMARY =====================
+function renderPage4(){
+  const harga = state.forecastHarga;
+  const pct = state.summaryPct;
+
+  // --- Recompute semua 5 skema di skenario representatif (summaryPct) ---
+  const s1_coret = computeHargaCoret(pct, harga);
+  const s1_cb = computeCashbackAOC(pct, harga);
+  const s1_budget = s1_coret.budget + s1_cb.budget;
+  const s1_dana = state.budgetPromo + s1_coret.komisi + s1_cb.komisi;
+  const s1_selisih = s1_dana - s1_budget;
+  const s1_pops = [s1_cb.n1, s1_cb.n2];
+
+  const s2 = computeChainedAOC(pct, harga, state.aoc2Vouchers);
+  const s3 = computeChainedAOC(pct, harga, state.aoc3Vouchers);
+
+  const r1 = computeRepeat(pct, harga);
+  const r1_pops = [r1.n, Math.round(r1.n*(state.retensiOrganik/100))];
+  const r2 = computeChainedRepeat(pct, harga, state.repeat2Vouchers);
+
+  const schemeRows = [
+    {name:'AOC Skema 01', trips:2, budget:s1_budget, dana:s1_dana, hasil:s1_selisih, pops:s1_pops, n1:s1_cb.n1, budgetSrc:'4% Komisi + Buffer 10jt'},
+    {name:'AOC Skema 02 (Chained 3V)', trips:4, budget:s2.totalBudget, dana:s2.totalDana, hasil:s2.selisih, pops:s2.pops, n1:s2.n1, budgetSrc:'4% Komisi + Buffer 10jt'},
+    {name:'AOC Skema 03 (Chained 5V)', trips:6, budget:s3.totalBudget, dana:s3.totalDana, hasil:s3.selisih, pops:s3.pops, n1:s3.n1, budgetSrc:'4% Komisi + Buffer 10jt'},
+    {name:'Repeat Skema 01', trips:2, budget:r1.budget, dana:r1.komisi, hasil:r1.profit, pops:r1_pops, n1:r1.n, budgetSrc:'4% Komisi saja'},
+    {name:'Repeat Skema 02 (3V)', trips:4, budget:r2.budget, dana:r2.komisi, hasil:r2.profit, pops:r2.pops, n1:r2.n1, budgetSrc:'4% Komisi saja'},
+  ];
+
+  const comparisonRows = schemeRows.map(s=>`
+    <tr>
+      <td>${s.name}</td>
+      <td class="num mono">${s.trips}x</td>
+      <td class="num mono">${fmtNum(s.n1)}</td>
+      <td class="num mono">${fmtRp(s.budget)}</td>
+      <td class="num mono">${fmtRp(s.dana)}</td>
+      <td class="num mono ${s.hasil>=0?'pos':'neg'}">${fmtRp(s.hasil)}</td>
+      <td><span class="badge ${s.hasil>=0?'ok':'warn'}"><span class="dot"></span>${s.hasil>=0?'Aman':'Waspada'}</span></td>
+    </tr>`).join('');
+
+  const profit2Rows = schemeRows.map(s=>{
+    const p2 = computeProfit2(s.n1, s.trips, harga, s.pops);
+    return `
+    <tr>
+      <td>${s.name}</td>
+      <td class="num mono">${s.trips}x</td>
+      <td class="num mono">${fmtRp(p2.ceiling)}</td>
+      <td class="num mono">${fmtRp(p2.funnelAdjusted)}</td>
+    </tr>`;
+  }).join('');
+
+  const totalCeiling = schemeRows.reduce((sum,s)=>sum+computeProfit2(s.n1,s.trips,harga,s.pops).ceiling,0);
+  const totalFunnelAdj = schemeRows.reduce((sum,s)=>sum+computeProfit2(s.n1,s.trips,harga,s.pops).funnelAdjusted,0);
+
+  const totalBudgetAll = s1_budget + s2.totalBudget + s3.totalBudget; // ilustratif kalau AOC dievaluasi terpisah
+  const monthlyBurnAOC = s1_budget/state.periodMonths;
+  const monthlyBurnRepeat = r1.budget/state.periodMonths;
+
+  return `
+  <div class="page">
+    <div class="page-head">
+      <div class="page-eyebrow">07 &middot; Ringkasan Eksekutif</div>
+      <h2>Lima skema, satu keputusan: pilih mana yang paling pas dengan selera risiko</h2>
+      <p class="desc">Ringkasan seluruh 5 skema (3 AOC + 2 Repeat) di skenario representatif <b>${fmtPct(pct,0)}</b>, harga ${fmtRp(harga)}. Ganti skenario di bawah untuk lihat perbandingan di titik lain.</p>
+      <div class="field-row" style="max-width:240px;margin-top:16px">
+        <div class="field"><label>Skenario Representatif</label>
+          <select onchange="setSchemePct('summaryPct', this.value)">
+            ${[10,15,25,50,75,100].map(p=>`<option value="${p}" ${state.summaryPct===p?'selected':''}>${fmtPct(p,0)}</option>`).join('')}
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Timeline Aktivasi</div>
+      <div class="panel">
+        <div style="display:flex;align-items:center;gap:0;flex-wrap:wrap">
+          ${['Agustus','September','Oktober','November','Desember'].map((m,i)=>`
+            <div style="flex:1;min-width:100px;text-align:center;padding:14px 8px;border-right:${i<4?'1px solid var(--line)':'none'}">
+              <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-soft);text-transform:uppercase">Bulan ${i+1}</div>
+              <div style="font-weight:700;font-size:14px;margin-top:4px">${m} 2026</div>
+            </div>
+          `).join('')}
+        </div>
+        <div class="foot-note">Mulai 1 Agustus 2026 (realistis mengingat waktu persiapan), berjalan penuh 5 bulan sampai 31 Desember 2026.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Perbandingan 5 Skema</div>
+      <div class="panel">
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Skema</th><th class="num">Total Trip</th><th class="num">N1 (Trip 1)</th><th class="num">Budget Dibutuhkan</th><th class="num">Dana/Komisi Terkumpul</th><th class="num">Selisih/Profit</th><th>Status</th></tr></thead>
+            <tbody>${comparisonRows}</tbody>
+          </table>
+        </div>
+        <div class="foot-note">AOC didanai <b>4% Komisi + Buffer Rp10 juta</b>; Repeat murni dari <b>4% Komisi</b> — setiap skema dievaluasi seolah dipilih sendiri (bukan dijalankan bersamaan), untuk perbandingan apel-ke-apel. Tabel ini pakai Harga Asumsi (${fmtRp(harga)}); di kelompok harga termurah, AOC Skema 03 bisa defisit tipis pada migrasi tinggi — detail di Halaman 4.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Profit dari Sisa Komisi 2% — per Skema</div>
+      <div class="panel">
+        <p style="font-size:13px;color:var(--ink-soft);margin-bottom:16px">Di luar 4% yang dipakai danai campaign, <b>2% sisanya tetap murni margin TBK</b> di setiap transaksi — baik trip yang dapat promo maupun tidak. Kolom Ceiling pakai rumus Target User &times; Jumlah Trip &times; 2% &times; Harga (asumsi semua orang tuntas seluruh journey); kolom Funnel-Adjusted pakai populasi riil tiap tahap (memperhitungkan drop-off) — angka yang lebih realistis untuk dipakai.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Skema</th><th class="num">Total Trip</th><th class="num">Profit 2% (Ceiling)</th><th class="num">Profit 2% (Funnel-Adjusted)</th></tr></thead>
+            <tbody>
+              ${profit2Rows}
+              <tr class="total-row"><td>Total</td><td></td><td class="num mono">${fmtRp(totalCeiling)}</td><td class="num mono">${fmtRp(totalFunnelAdj)}</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="foot-note">⚠️ Ceiling itu batas atas teoritis (semua orang tuntas 100% journey) — jangan dipakai sebagai target, cuma referensi maksimum. Angka Funnel-Adjusted yang lebih jujur mewakili ekspektasi realistis.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Gambaran Cepat — AOC Skema 01 &amp; Repeat Skema 01 (Baseline)</div>
+      <div class="stat-strip">
+        <div class="stat-box"><div class="lbl">Budget AOC-01 (5 bln)</div><div class="val">${fmtRp(s1_budget)}</div></div>
+        <div class="stat-box"><div class="lbl">Selisih AOC-01</div><div class="val" style="color:${s1_selisih>=0?'var(--surplus)':'var(--deficit)'}">${fmtRp(s1_selisih)}</div></div>
+        <div class="stat-box"><div class="lbl">Burn Rate AOC-01/Bulan</div><div class="val">${fmtRp(monthlyBurnAOC)}</div></div>
+        <div class="stat-box"><div class="lbl">Profit Repeat-01 (5 bln)</div><div class="val" style="color:var(--surplus)">${fmtRp(r1.profit)}</div></div>
+        <div class="stat-box"><div class="lbl">Burn Rate Repeat-01/Bulan</div><div class="val">${fmtRp(monthlyBurnRepeat)}</div></div>
+      </div>
+    </div>
+
+    <div class="insight">
+      <div class="tag">Rekomendasi</div>
+      <h3>Kelimanya layak jalan — bedanya di ambisi dan kompleksitas operasional</h3>
+      <p><b>1. Kalau prioritasnya kesederhanaan operasional:</b> AOC Skema 01 + Repeat Skema 01 sudah cukup — mekanismenya paling gampang dijelaskan ke tim lapangan dan ke penumpang.</p>
+      <p><b>2. Kalau prioritasnya memaksimalkan loyalitas jangka pendek:</b> Chained Promo (Skema 02/03 AOC, Skema 02 Repeat) mengunci penumpang ke lebih banyak trip — tapi ingat, makin panjang rantai vouchernya, makin kecil populasi yang benar-benar tuntas (lihat funnel di tiap halaman skema).</p>
+      <p><b>3. Hampir semua skema aman secara budget di seluruh rentang skenario 10%&ndash;100%</b> — satu pengecualian: <b>AOC Skema 03 di kelompok harga termurah mulai defisit tipis begitu migrasi melewati ~93%</b> (lihat Halaman 4). Kalau mau tetap agresif dengan Skema 03 di rute-rute murah, siapkan mitigasi (turunkan salah satu nilai voucher, atau alokasikan buffer tambahan di luar Rp10 juta).</p>
+      <p><b>4. Yang perlu dipantau:</b> funnel drop-off riil di lapangan versus proyeksi retensi organik ${fmtPct(state.retensiOrganik,0)} — kalau angka riil lebih rendah dari proyeksi di skema berantai (02/03), evaluasi ulang di tengah jalan, jangan tunggu Desember.</p>
+    </div>
+
+  </div>`;
+}
+
+function renderApp(){
+  renderHeroStats();
+  renderNav();
+  const el = document.getElementById('app');
+  const pages = {
+    1: renderPage1, 2: renderPage2, 3: renderPage_AOC2, 4: renderPage_AOC3,
+    5: renderPage3, 6: renderPage_Repeat2, 7: renderPage4,
+  };
+  el.innerHTML = pages[state.activePage]();
+}
+
+renderApp();
+</script>
+</body>
+</html>
